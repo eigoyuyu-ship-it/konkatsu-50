@@ -1,0 +1,57 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { getCollection } from 'astro:content';
+
+const articles = (await getCollection('articles', ({ data }) => !data.draft)).sort(
+  (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: '50代からの婚活メモ',
+    url: new URL('/', Astro.site).href,
+    inLanguage: 'ja',
+    description: '50代以上の婚活・再婚活を、料金・手順・安全の3点から整理するメモ',
+  },
+];
+---
+
+<BaseLayout title="50代からの婚活メモ" description="50代以上の婚活・再婚活を、料金・手順・安全の3点から整理するメモ" jsonLd={jsonLd}>
+  <h1>50代からの婚活を、料金と手順と安全から整理する</h1>
+  <p>このサイトは、50代以上の婚活・再婚活を考える方に向けて、「何から始めるか」「総額はいくらかかるか」「どう選べば安全か」を、公式情報と公的統計に基づいて整理するメモです。成婚を保証する表現や、根拠のないランキングは扱いません。</p>
+  <p>2024年に結婚した50代のうち、再婚は男性の72.9%、女性の79.7%でした（厚生労働省「人口動態統計」に基づく集計）。50代の婚活では、再婚は少数派ではありません。焦らず、料金と契約条件を確認しながら進めるための材料を揃えます。</p>
+  <p>婚活を装ったロマンス詐欺・投資勧誘が増えています。会ったことのない相手からお金の話が出たら、送金の前に警察相談専用電話 #9110 か消費者ホットライン 188 に相談してください。各記事にも安全のための確認項目を入れています。</p>
+
+  <h2>4つの柱</h2>
+  <ul>
+    <li><strong>はじめ方</strong>：50代からの婚活の全体像と、最初の一歩の手順</li>
+    <li><strong>料金と選び方</strong>：結婚相談所の料金の仕組み・総額の見方と、オンライン型と対面型の選び方</li>
+    <li><strong>安全対策</strong>：ロマンス詐欺・勧誘の見分け方と、マッチングアプリの安全な使い方</li>
+    <li><strong>手続きと契約</strong>：資料請求・無料面談の進め方と、入会前チェックリスト（退会・返金・クーリングオフ）</li>
+  </ul>
+
+  <h2>新しい記事</h2>
+  {
+    articles.length === 0 ? (
+      <p>記事は準備中です。</p>
+    ) : (
+      <ul class="card-list">
+        {articles.map((a) => (
+          <li class="card">
+            <a class="card-link" href={`/articles/${a.id}/`}>
+              {a.data.image && <img class="card-thumb" src={a.data.image} alt="" loading="lazy" />}
+              <span class="card-body">
+                <span class="pillar-badge">{a.data.pillar}</span>
+                <span class="card-title">{a.data.title}</span>
+                <span class="card-desc">{a.data.description}</span>
+                <span class="card-more">記事を読む ›</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</BaseLayout>
