@@ -26,7 +26,7 @@ howtoSteps:
     text: "中途解約で返金される範囲と、解約手数料の上限の考え方を確認する"
 sources:
   - label: "パーソナル婚活 naco-do 公式サイト"
-    url: "https://naco-do.com/"
+    url: "https://t.felmat.net/fmcl?ak=Z50330.1.O89133Z.P144264N"
   - label: "消費者庁 特定商取引法ガイド「結婚相手紹介サービスとクーリング・オフ」"
     url: "https://www.no-trouble.caa.go.jp/case/continuousservices/case01.html"
 sheetSteps:
@@ -79,3 +79,5 @@ sheetBring:
 ## 契約前に書面で確認する3点
 
 成婚の定義、成婚料の発生条件、中途解約の清算方法は、口頭ではなく概要書面と契約書面で確認します。分からない点は、その場で決めず持ち帰って確認する進め方が安全です。
+
+<img src="https://t.felmat.net/fmimp/Z50330.O89133Z.P144264N" width="1" height="1" style="border:none;" alt="" />

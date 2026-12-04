@@ -26,7 +26,7 @@ howtoSteps:
     text: "概要書面で料金と解約条件を再確認してから入会を判断する"
 sources:
   - label: "パーソナル婚活 naco-do 公式サイト"
-    url: "https://naco-do.com/"
+    url: "https://t.felmat.net/fmcl?ak=Z50330.1.O89133Z.P144264N"
   - label: "消費者庁 特定商取引法ガイド「結婚相手紹介サービスとクーリング・オフ」"
     url: "https://www.no-trouble.caa.go.jp/case/continuousservices/case01.html"
 sheetSteps:
@@ -65,7 +65,8 @@ sheetBring:
 <div class="cta-box">
 <p><strong>この記事で例にしたオンライン型の相談所</strong></p>
 <p>パーソナル婚活 naco-do（公式サイト）。無料面談はオンラインで受けられます。料金は公式サイトの表示を面談で再確認してください。</p>
-<a class="cta-button" href="https://naco-do.com/" rel="sponsored nofollow noopener" target="_blank">naco-do公式サイトで無料面談を確認する</a>
+<a class="cta-button" href="https://t.felmat.net/fmcl?ak=Z50330.1.O89133Z.P144264N" rel="sponsored nofollow noopener" target="_blank">naco-do公式サイトで無料面談を確認する</a>
+<img src="https://t.felmat.net/fmimp/Z50330.O89133Z.P144264N" width="1" height="1" style="border:none;" alt="" />
 <p class="cta-note">広告：当サイトはアフィリエイトプログラムに参加しています。リンク先は公式サイトです。</p>
 </div>
 

@@ -28,7 +28,7 @@ sources:
   - label: "消費者庁 特定商取引法ガイド「結婚相手紹介サービスとクーリング・オフ」"
     url: "https://www.no-trouble.caa.go.jp/case/continuousservices/case01.html"
   - label: "パーソナル婚活 naco-do 公式サイト"
-    url: "https://naco-do.com/"
+    url: "https://t.felmat.net/fmcl?ak=Z50330.1.O89133Z.P144264N"
 ---
 関西で対面型の結婚相談所を探す場合、広告の印象ではなく「通い続けられるか」で候補を絞ることが大切です。大阪・兵庫・京都での探し方を手順で整理します。
 
@@ -52,3 +52,5 @@ sources:
 ## オンライン型という選択肢
 
 通える範囲に候補がない場合は、オンライン完結型も同じ土俵で比べてください。面談もオンラインで済むため、地域に縛られずに活動できます。このサイトの「選び方」の記事に比較表があります。
+
+<img src="https://t.felmat.net/fmimp/Z50330.O89133Z.P144264N" width="1" height="1" style="border:none;" alt="" />

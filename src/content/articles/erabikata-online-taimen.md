@@ -26,7 +26,7 @@ howtoSteps:
     text: "中途解約の清算と休会の扱いを確認してから契約する"
 sources:
   - label: "パーソナル婚活 naco-do 公式サイト"
-    url: "https://naco-do.com/"
+    url: "https://t.felmat.net/fmcl?ak=Z50330.1.O89133Z.P144264N"
   - label: "消費者庁 特定商取引法ガイド「結婚相手紹介サービスとクーリング・オフ」"
     url: "https://www.no-trouble.caa.go.jp/case/continuousservices/case01.html"
 sheetSteps:
@@ -65,3 +65,5 @@ sheetBring:
 ## 向いている人の目安
 
 仕事や介護で店舗へ通う時間が取りにくい人はオンライン型、顔を見て相談しながら進めたい人は対面型が候補になります。どちらも無料面談を受けてから決める進め方が基本です。
+
+<img src="https://t.felmat.net/fmimp/Z50330.O89133Z.P144264N" width="1" height="1" style="border:none;" alt="" />
